@@ -8,10 +8,14 @@ Week 1 is mostly just getting git set up on your local computer, starting a GitH
 * Getting Started with GitHub (~40m)
 
 ### SciComp
-* getting started/installation help
-* command-line resources/help
-* thoughts on GUI clients
-* git resources
+- course intro
+- summary/commentary
+- commandline and GUI thoughts
+- GitHub organizations
+- when should you commit? what should I commit?
+- tips & miscellaneous
+- next assignment
+- Q&A
 
 # week 2
 Week 2 covers fundamental, everyday git and GitHub operations.
@@ -21,9 +25,13 @@ Week 2 covers fundamental, everyday git and GitHub operations.
 * Working with Branches (1h15m)
 
 ### SciComp
-* GitHub organizations
-* the JaneliaSciComp org
-* recovering from problems
+- summary/commentary
+- central concept: your repo is yours (local vs remote repos)
+- git branching from a graph perspective
+- common workflows with branches
+- tips & miscellaneous
+- next assignment 
+- Q&A
 
 # week 3
 Week 3 covers more fundamentals.
@@ -33,10 +41,13 @@ Week 3 covers more fundamentals.
 * Collaboration in GitHub (1h)
 
 ### SciComp
-* rebase vs merge
-* merge conflict tools
-* common branching workflows
-* comments on next optional sections
+- summary/commentary
+- merge conflict tools
+- rebase vs merge
+- advanced topics I
+- tips & miscellaneous
+- next assignment 
+- Q&A
 
 # week 4
 Week 4 will be a mix of optional and advanced topics, selected at least partly by participants. If there is great enthusiasm and a long list of such topics, we can stretch things to another week.
@@ -49,8 +60,9 @@ Week 4 will be a mix of optional and advanced topics, selected at least partly b
 * Intro to Continuous Integration and Delivery (45m) (totally optional)
 
 ### SciComp
-* advanced topics
-* separating developing and running code
-* tips and advice?
-* more on IDEs? (Matlab?)
-* wrap-up
+- summary/commentary
+- other GitHub tools
+- advanced topics II
+- tips & miscellaneous
+- wrap-up
+- Q&A
