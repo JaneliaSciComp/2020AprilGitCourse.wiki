@@ -4,8 +4,8 @@ This is still in development! Based on feedback from the class, everything is su
 Week 1 is mostly just getting git set up on your local computer, starting a GitHub account, and doing a some basic git tasks.
 
 ### Udemy
-* Getting Started with Git (~1h) 
-* Getting Started with GitHub (~40m)
+* Section 1: Getting Started with Git (~1h) 
+* Section 2: Getting Started with GitHub (~40m)
 
 ### SciComp
 - course intro
@@ -21,8 +21,11 @@ Week 1 is mostly just getting git set up on your local computer, starting a GitH
 Week 2 covers fundamental, everyday git and GitHub operations.
 
 ### Udemy
-* Fork and Clone (1h15m)
-* Working with Branches (1h15m)
+* Section 3: Fork and Clone (1h15m)
+* Section 4: Working with Branches (1h15m)
+* video 34 from Section 5 (more on merges)
+* Section 10: Using Git and GitHub from the IDE (2h) (optional; watch the video for your IDE if you like)
+
 
 ### SciComp
 - summary/commentary
@@ -37,8 +40,8 @@ Week 2 covers fundamental, everyday git and GitHub operations.
 Week 3 covers more fundamentals.
 
 ### Udemy
-* Merge Conflicts (1h)
-* Collaboration in GitHub (1h)
+* Section 5: Merge Conflicts (1h)
+* Section 6: Collaboration in GitHub (1h)
 
 ### SciComp
 - summary/commentary
@@ -53,11 +56,10 @@ Week 3 covers more fundamentals.
 Week 4 will be a mix of optional and advanced topics, selected at least partly by participants. If there is great enthusiasm and a long list of such topics, we can stretch things to another week.
 
 ### Udemy
-* Working with an Open Source Project (1h10m) (some optional?)
-* Markdown (1h10m) (optional?)
-* GitHub Pages (20m) (optional)
-* Using Git and GitHub from the IDE (2h) (mostly optional)
-* Intro to Continuous Integration and Delivery (45m) (totally optional)
+* Section 7: Working with an Open Source Project (1h10m)
+* Section 8: Markdown (1h10m) (optional; Markdown is easy to look up as you need it)
+* Section 9: GitHub Pages (20m) (optional; most people will never need it)
+* Section 11: Intro to Continuous Integration and Delivery (45m) (totally optional; you'll know if you need it)
 
 ### SciComp
 - summary/commentary
