@@ -30,8 +30,9 @@ Week 2 covers fundamental, everyday git and GitHub operations.
 ### SciComp
 - summary/commentary
 - central concept: your repo is yours (local vs remote repos)
-- git branching from a graph perspective
-- common workflows with branches
+- central concept: git branching from a graph perspective
+- deleting, renaming, and moving files
+- git reset
 - tips & miscellaneous
 - next assignment 
 - Q&A
@@ -46,6 +47,7 @@ Week 3 covers more fundamentals.
 ### SciComp
 - summary/commentary
 - merge conflict tools
+- common workflows with branches
 - rebase vs merge
 - advanced topics I
 - tips & miscellaneous
