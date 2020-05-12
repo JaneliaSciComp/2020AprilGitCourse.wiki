@@ -32,7 +32,6 @@ Week 2 covers fundamental, everyday git and GitHub operations.
 - central concept: your repo is yours (local vs remote repos)
 - central concept: git branching from a graph perspective
 - deleting, renaming, and moving files
-- git reset
 - tips & miscellaneous
 - next assignment 
 - Q&A
@@ -46,16 +45,15 @@ Week 3 covers more fundamentals.
 
 ### SciComp
 - summary/commentary
-- merge conflict tools
 - common workflows with branches
-- rebase vs merge
-- advanced topics I
-- tips & miscellaneous
+- merge conflict tools
+- git reset
+- git stash
 - next assignment 
 - Q&A
 
 # week 4
-Week 4 will be a mix of optional and advanced topics, selected at least partly by participants. If there is great enthusiasm and a long list of such topics, we can stretch things to another week.
+Week 4 will be a mix of optional, intermediate, and advanced topics.
 
 ### Udemy
 * Section 7: Working with an Open Source Project (1h10m)
@@ -66,7 +64,7 @@ Week 4 will be a mix of optional and advanced topics, selected at least partly b
 ### SciComp
 - summary/commentary
 - other GitHub tools
-- advanced topics II
-- tips & miscellaneous
+- rebase vs merge
+- advanced topics/you should know this exists
 - wrap-up
 - Q&A
