@@ -9,7 +9,8 @@ Here are some useful resources for learning and using git and GitHub.
 **Websites**
 * [git's site](http://git-scm.com)
 * [another one](http://pcottle.github.io/learnGitBranching/) that is more game-like, with a couple dozen exercises
-* [Think Like a Git](http://think-like-a-git.net/) -- "My goal with this site is to help you, Dear Reader, understand what those smug bastards are talking about."
+* [Think Like a Git](http://think-like-a-git.net/) - "My goal with this site is to help you, Dear Reader, understand what those smug bastards are talking about."
+* [Git from the Bottom Up](https://jwiegley.github.io/git-from-the-bottom-up/) - all the gory details on git internals
 
 **GUI clients**
 * [SourceTree](http://www.sourcetreeapp.com/) – Atlassian's free GUI client for Mac and Windows; however, recent versions require an Atlassian login to use
