@@ -63,8 +63,8 @@ Week 4 will be a mix of optional, intermediate, and advanced topics.
 
 ### SciComp
 - summary/commentary
-- other GitHub tools
 - rebase vs merge
+- other GitHub tools
 - advanced topics/you should know this exists
 - wrap-up
 - Q&A
