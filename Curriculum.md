@@ -1,5 +1,3 @@
-This is still in development! Based on feedback from the class, everything is subject to change (especially the pace and the SciComp topics).
-
 # week 1
 Week 1 is mostly just getting git set up on your local computer, starting a GitHub account, and doing a some basic git tasks.
 
