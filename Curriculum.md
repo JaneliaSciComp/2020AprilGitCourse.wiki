@@ -10,7 +10,7 @@ Week 1 is mostly just getting git set up on your local computer, starting a GitH
 - summary/commentary
 - commandline and GUI thoughts
 - GitHub organizations
-- when should you commit? what should I commit?
+- when should you commit? what should you commit?
 - tips & miscellaneous
 - next assignment
 - Q&A
